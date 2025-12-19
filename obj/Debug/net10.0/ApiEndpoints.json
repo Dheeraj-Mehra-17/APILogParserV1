@@ -1,0 +1,74 @@
+[
+  {
+    "ContainingType": "ApiLogParser.Controllers.ApiLogController",
+    "Method": "GetAvailableApis",
+    "RelativePath": "api/ApiLog/apis",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiLogParser.Controllers.ApiLogController",
+    "Method": "ClearCache",
+    "RelativePath": "api/ApiLog/clear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiLogParser.Controllers.ApiLogController",
+    "Method": "GetSourceFiles",
+    "RelativePath": "api/ApiLog/files",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiLogParser.Controllers.ApiLogController",
+    "Method": "ParseLogs",
+    "RelativePath": "api/ApiLog/parse",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApiLogParser.Models.ParseRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiLogParser.Controllers.ApiLogController",
+    "Method": "SearchExecutions",
+    "RelativePath": "api/ApiLog/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "ApiLogParser.Models.SearchRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ApiLogParser.Controllers.ApiLogController",
+    "Method": "GetStatistics",
+    "RelativePath": "api/ApiLog/statistics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

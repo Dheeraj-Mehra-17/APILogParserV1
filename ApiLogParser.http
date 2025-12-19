@@ -1,0 +1,6 @@
+@ApiLogParser_HostAddress = http://localhost:5079
+
+GET {{ApiLogParser_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
